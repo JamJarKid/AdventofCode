@@ -4,6 +4,7 @@ authors = [{name = "Maliek Curtis"}]
 version = "1.0.0"
 dependencies = [
     "pytest>=9.0.1",
+    "ruff>=0.14.7",
 ]
 [build-system]
 requires = ["setuptools"]
