@@ -1,0 +1,24 @@
+[project]
+name = "aoc2025"
+authors = [{name = "Maliek Curtis"}]
+version = "1.0.0"
+dependencies = [
+    "pytest>=9.0.1",
+]
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
+[tool.ruff.lint]
+select = ["E", "W", "F", "D", "I", "UP", "S", "BLE", "B", "A", "C4", 
+          "ISC", "G", "T20", "PT", "Q", "RET", "SLF", "SIM", "ERA", 
+          "PGH", "PL", "AIR", "RUF"]
+ignore = ["B905", "ISC001", "UP032"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
