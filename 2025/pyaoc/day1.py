@@ -14,7 +14,6 @@ def parse_input(input_dir: Path, file_name: str) -> list[int]:
             operator = -1 if line[0] == "L" else 1
             rotation_amount = int(line[1:])
             rotations.append(operator * rotation_amount)
-    print(rotations)
     return rotations
 
 
@@ -44,7 +43,6 @@ def calculate_rotations(rotations: list[int]) -> int:
             dial = dial + DIAL_MAX
 
     return zeroes
-
 
 def solve(input_dir: Path, file_name: str) -> int:
     """Solve day 1 puzzle."""
